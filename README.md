@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # welcome-message
 
 ## Summary
@@ -75,3 +76,7 @@ This extension illustrates the following concepts:
 - [Publish SharePoint Framework applications to the Marketplace](https://docs.microsoft.com/sharepoint/dev/spfx/publish-to-marketplace-overview)
 - [Microsoft 365 Patterns and Practices](https://aka.ms/m365pnp) - Guidance, tooling, samples and open-source controls for your Microsoft 365 development
 - [Heft Documentation](https://heft.rushstack.io/)
+=======
+# welcomemessage
+Custon welcome message control
+>>>>>>> a117ae3abe83e75298849eaa597d4dc4602d307f
